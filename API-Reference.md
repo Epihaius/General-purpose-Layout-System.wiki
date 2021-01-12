@@ -71,7 +71,7 @@ Check whether a vertical proportion has been explicitly set for the row with the
 
 ### `get_row_proportion`(index: _int_) → float
 Return the vertical proportion that has been explicitly set for the row with the given index.  
-It is an error to call this if [`has_row_proportion(index)`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#has_row_proportionindex-int---bool) returns False.
+It is an error to call this if [`has_row_proportion(index)`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#has_row_proportionindex-int--bool) returns False.
 <br/><br/>
 
 ### `set_row_proportion`(index: _int_, proportion: _float_)
@@ -94,7 +94,7 @@ Check whether a horizontal proportion has been explicitly set for the column wit
 
 ### `get_column_proportion`(index: _int_) → float
 Return the horizontal proportion that has been explicitly set for the column with the given index.  
-It is an error to call this if [`has_column_proportion(index)`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#has_column_proportionindex-int---bool) returns False.
+It is an error to call this if [`has_column_proportion(index)`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#has_column_proportionindex-int--bool) returns False.
 <br/><br/>
 
 ### `set_column_proportion`(index: _int_, proportion: _float_)
