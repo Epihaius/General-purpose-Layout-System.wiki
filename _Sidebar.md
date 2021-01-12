@@ -9,3 +9,7 @@
     * [The effect of borders on proportions](https://github.com/Epihaius/General-purpose-Layout-System/wiki#the-effect-of-borders-on-proportions)
   * [Aligning an object within its cell](https://github.com/Epihaius/General-purpose-Layout-System/wiki#aligning-an-object-within-its-cell)
   * [Distribution of available space - quick recap](https://github.com/Epihaius/General-purpose-Layout-System/wiki#distribution-of-available-space---quick-recap)
+* [API Reference](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference)
+  * [Sizer](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#class-sizer)
+  * [SizerCell](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#class-sizercell)
+  * [Primitive](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#class-primitive)
