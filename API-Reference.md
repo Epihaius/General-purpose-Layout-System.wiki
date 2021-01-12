@@ -40,7 +40,7 @@ Return a list of all the [`Primitive`](https://github.com/Epihaius/General-purpo
 <br/><br/>
 
 ### `set_min_size_stale`(stale: _bool_)
-This method can be called to force or prevent a recalculation of the minimum size of this sizer when [`update_min_size`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#update_min_size---int-tuple) is called.  
+This method can be called to force or prevent a recalculation of the minimum size of this sizer when [`update_min_size`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#update_min_size--int-tuple) is called.  
 Use with caution.
 <br/><br/>
 
