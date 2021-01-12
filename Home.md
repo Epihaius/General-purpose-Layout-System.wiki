@@ -5,9 +5,9 @@ The provided layout system allows any kind of objects that can be given a positi
 
 ## Overview
 
-This layout system makes use of two basic classes: the [`Primitive`]() class and the [`Sizer`]() class.
+This layout system makes use of two basic classes: the [`Primitive`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#class-primitive) class and the [`Sizer`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#class-sizer) class.
 
-The Primitive class is a more or less "abstract" class for representing the objects to be added to the layout system. It is meant to be modified or subclassed; specifically, its [`set_pos`]() and [`set_size`]() methods might have to be adapted to apply the correct position and size to the actual object. Other code that deals directly with the object's position and size might also need to be adjusted.
+The Primitive class is a more or less "abstract" class for representing the objects to be added to the layout system. It is meant to be modified or subclassed; specifically, its [`set_pos`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#set_pospos-int-tuple-1) and [`set_size`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#set_sizesize-int-tuple--int-tuple) methods might have to be adapted to apply the correct position and size to the actual object. Other code that deals directly with the object's position and size might also need to be adjusted.
 If the layout system is applied to an existing GUI system for instance, then it could be said that the Primitive class is the "glue" between that GUI system and the layout system.
 
 ```python
@@ -67,14 +67,14 @@ sizer.add((20, 0))
 sizer.add(subsizer)
 ```
 
-Objects can also be inserted into a sizer, by specifying an integer for the `index` parameter of the [`add`]() method (the default value is `None`, to indicate that the object should simply be appended):
+Objects can also be inserted into a sizer, by specifying an integer for the `index` parameter of the [`add`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#addobj-primitivesizerint-tuple-proportions-float-tuple-alignments-str-tuple-borders-int-tuple-index-int--sizercell) method (the default value is `None`, to indicate that the object should simply be appended):
 
 ```python
 # insert a primitive before the third object in the sizer
 sizer.add(prim, index=2)
 ```
 
-When an object is added to a sizer, a "cell" is created to hold it. This is an instance of a special [`SizerCell`]() class, which is dedicated to managing certain sizer-related properties associated with the object. This class also serves as an abstraction of the three types of objects that can be added to a sizer, so they can be handled in the same way.  
+When an object is added to a sizer, a "cell" is created to hold it. This is an instance of a special [`SizerCell`](https://github.com/Epihaius/General-purpose-Layout-System/wiki/API-Reference#class-sizercell) class, which is dedicated to managing certain sizer-related properties associated with the object. This class also serves as an abstraction of the three types of objects that can be added to a sizer, so they can be handled in the same way.  
 A Primitive or Sizer instance keeps a reference to the SizerCell that it's inside of.  
 Although objects can't be retrieved from a sizer directly, their cells can. An object itself can then be retrieved from its cell.
 
@@ -276,7 +276,7 @@ sizer.add(prim3, proportions=(1., 0.))
 ```
 
 The code above will produce a layout in which the middle primitive looks smaller than the other two, due to the borders not being taken into account when distributing the available width to their columns.
-If this is a problem, it might be preferable to insert size tuples in between the primitives, even though these additional objects will make computing the layout less efficient. But in case these borders are all equal and should appear between all primitives, [inserting gaps]() between the columns would be an even better solution.
+If this is a problem, it might be preferable to insert size tuples in between the primitives, even though these additional objects will make computing the layout less efficient. But in case these borders are all equal and should appear between all primitives, [inserting gaps](https://github.com/Epihaius/General-purpose-Layout-System/wiki#inserting-gaps-between-rows-and-columns) between the columns would be an even better solution.
 
 
 ## Aligning an object within its cell
